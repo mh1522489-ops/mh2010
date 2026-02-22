@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Page Title</title>
+    </head>
+    <body>
+      <form method="post" action="User information ">
+     
+ <fieldset>
+     
+ <legend>Log in </legend> 
+  
+   <input 
+ id="type1" type="email"
+  required
+ placeholder="email">
+      <label for="type1">
+      User email
+  </label>
+ 
+  <br />
+  <br />    
+      <input id="type2"
+       type="password"
+        required
+         placeholder="password">
+  <label for="type2">
+  User password
+</label>     
+ <br />
+ <br />         
+ <label >what is your country</label>           
+
+<select>
+ <option value="egypt">egypt</option> 
+ <option value="Morocco">Morocco</option>
+ <option value="sodan">sodan</option>  
+    
+ <option value="USE">USE</option>   
+</select>        
+     
+ <br />
+ 
+ <p> Before logging in, you must agree to <a href="#">privacy policy </a></p>
+ </fieldset>
+  </form>  
+ </body>
+</html>
